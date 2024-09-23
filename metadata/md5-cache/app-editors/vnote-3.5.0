@@ -1,0 +1,13 @@
+DEFINED_PHASES=configure install postinst postrm preinst prepare
+DEPEND=>=dev-qt/qtcore-5.9:5= >=dev-qt/qtwebengine-5.9:5=[widgets] >=dev-qt/qtsvg-5.9:5= dev-util/desktop-file-utils x11-misc/shared-mime-info
+DESCRIPTION=VNote is a Qt-based, free and open source note-taking application, focusing on Markdown now. VNote is designed to provide a pleasant note-taking platform with excellent editing experience. VNote is NOT just a simple editor for Markdown. By providing notes management, VNote makes taking notes in Markdown simpler. In the future, VNote will support more formats besides Markdown. Utilizing Qt, VNote could run on Linux, Windows, and macOS.
+EAPI=7
+HOMEPAGE=https://github.com/vnotex/vnote
+INHERIT=qmake-utils xdg
+KEYWORDS=~amd64 ~arm ~arm64 ~x86
+LICENSE=MIT
+RDEPEND=>=dev-qt/qtcore-5.9:5= >=dev-qt/qtwebengine-5.9:5=[widgets] >=dev-qt/qtsvg-5.9:5=
+SLOT=0
+SRC_URI=https://github.com/vnotex/vnote/archive/refs/tags/v3.5.0.tar.gz -> vnote-3.5.0.tar.gz https://github.com/tamlok/hoedown/archive/4.0.0.tar.gz -> hoedown-4.0.0.tar.gz https://github.com/markedjs/marked/archive/v0.6.0.tar.gz -> marked-0.6.0.tar.gz
+_eclasses_=multilib	4a33c9008e5ee30cb8840a3fdc24df2b	qmake-utils	59420c906278d16deaaa629f9d115707	toolchain-funcs	badd6e329e1f3e6bee99b35bf8763ce8	xdg	6024fbc93167fad782e2032933654857	xdg-utils	fffb53a53cf17c9c0c998a3c0a590c7e
+_md5_=aa0da6963154fee99a715e72204871cb

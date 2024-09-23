@@ -1,0 +1,16 @@
+BDEPEND=virtual/pkgconfig
+DEFINED_PHASES=compile install prepare
+DEPEND=dev-dotnet/dotnetcore-sdk-bin:5.0
+DESCRIPTION=The Free Software Media System
+EAPI=7
+HOMEPAGE=https://jellyfin.org
+INHERIT=systemd wrapper
+IUSE=synchronous wal big_cache
+KEYWORDS=~amd64
+LICENSE=GPL-2
+RDEPEND=dev-dotnet/dotnetcore-sdk-bin:5.0 >=media-video/ffmpeg-4.2.2 media-tv/jellyfin-web acct-group/jellyfin acct-user/jellyfin app-crypt/mit-krb5 dev-db/sqlite dev-util/lttng-ust media-libs/fontconfig media-libs/freetype
+RESTRICT=network-sandbox
+SLOT=0
+SRC_URI=https://github.com/jellyfin/jellyfin/archive/v10.7.7.tar.gz -> jellyfin-10.7.7.tar.gz
+_eclasses_=multilib	4a33c9008e5ee30cb8840a3fdc24df2b	systemd	2736b403a83f194b59b767f3b344c2c1	toolchain-funcs	badd6e329e1f3e6bee99b35bf8763ce8	wrapper	4a1902f969e5718126434fc35f3a0d9c
+_md5_=373b34bf462a41a6ca25486284f9333f
