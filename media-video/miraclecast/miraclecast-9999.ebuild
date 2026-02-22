@@ -9,7 +9,7 @@
 # @BLURB: 
 # @DESCRIPTION:
 
-EAPI=7
+EAPI=8
 
 inherit cmake
 
