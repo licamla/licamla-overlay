@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<name>licamla</name>
+		<email>licamla@live.cn</email>
+	</maintainer>
+	<longdescription lang="en">
+		Raccoon Work (商汤小浣熊) is an AI assistant from SenseTime that gets real
+		work done: built for real work scenarios, it starts from a requirement
+		and reliably delivers editable, shareable and reusable office results.
+		This package installs the vendor's upstream Linux x86_64 .deb payload
+		verbatim under /opt/商汤小浣熊 and provides a /usr/bin/raccoon-ai
+		launcher plus the desktop entry.
+	</longdescription>
+	<longdescription lang="zh">
+		商汤小浣熊（Raccoon Work）是商汤科技出品、能搞定工作的 AI 助手。
+		由商汤科技出品，面向真实工作场景，实现从需求出发，稳定交付可编辑、
+		可协作、可复用的办公成果。本包将上游 Linux x86_64 .deb 原样安装到
+		/opt/商汤小浣熊，并提供 /usr/bin/raccoon-ai 启动命令与桌面菜单项。
+	</longdescription>
+	<upstream>
+		<remote-id type="homepage">https://xiaohuanxiong.com</remote-id>
+	</upstream>
+</pkgmetadata>
