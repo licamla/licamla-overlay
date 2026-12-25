@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<name>licamla</name>
+		<email>licamla@live.cn</email>
+	</maintainer>
+	<longdescription lang="en">
+		Goose Desktop is an extensible open source AI agent. This package installs
+		the upstream Linux x86_64 Vulkan .deb payload verbatim under /usr/lib/goose,
+		along with the /usr/bin/goose launcher, desktop entry and icon.
+	</longdescription>
+	<upstream>
+		<remote-id type="github">aaif-goose/goose</remote-id>
+	</upstream>
+</pkgmetadata>

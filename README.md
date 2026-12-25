@@ -36,7 +36,7 @@ sudo emerge -av media-plugins/osdlyrics
 ## Packages
 
 - **app-editors/vnote**:  Markdown note
-- **dev-util/raccoon-ai**: 商汤小浣熊：由商汤科技出品，面向真实工作场景，实现从需求出发，稳定交付可编辑、可协作、可复用的办公成果
+- **dev-util/raccoon-ai-bin**: 商汤小浣熊：由商汤科技出品，面向真实工作场景，实现从需求出发，稳定交付可编辑、可协作、可复用的办公成果
 - **gnome-base/gnome-extra-apps**: add mail use flag for disable mail-client/evolution
 - **media-plugins/osdlyrics**: display lyrics on desktop
 - **net-misc/rtl88x2bu**: driver for rtl88x2bu wifi adaptors based on Realtek's source distributed with myriad adapters
